@@ -4,6 +4,12 @@
 
 ODIN is a full club ERP built with **Flutter**, **NestJS**, **MongoDB** and a set of **Python AI services**. Coaches, medical staff, managers and players each get their own space. The app predicts injury risk, estimates recovery time, recognises injuries and gym equipment from photos, values players, analyses match videos and suggests tactics.
 
+## 🎥 Demo — Medical module (my part)
+
+<p align="center"><img width="380" alt="ODIN_camera_AI_README" src="https://github.com/user-attachments/assets/a2d3ea8b-8df0-4924-9f5d-fe4eb65996fb" /></p>
+
+**My contribution (Med Amine Kasdaoui):** injury-risk prediction (calibrated Random Forest), Injury Cam (Keras CNN, 5 classes), Equipment Cam (MobileNetV2 + TFLite, 8 machines), match simulation with fatigue alerts, and the recovery calendar.
+
 ```text
 odin_erp_club/
 ├── mobile/    Flutter app (Android, iOS, web, desktop) + admin web
